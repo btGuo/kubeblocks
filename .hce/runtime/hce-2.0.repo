@@ -1,0 +1,13 @@
+[base]
+name=Huawei Cloud EulerOS 2.0 base
+baseurl=https://repo.huaweicloud.com/hce/2.0/os/$basearch/
+enabled=1
+gpgcheck=1
+gpgkey=https://repo.huaweicloud.com/hce/2.0/os/RPM-GPG-KEY-HCE-2
+
+[updates]
+name=Huawei Cloud EulerOS 2.0 updates
+baseurl=https://repo.huaweicloud.com/hce/2.0/updates/$basearch/
+enabled=1
+gpgcheck=1
+gpgkey=https://repo.huaweicloud.com/hce/2.0/updates/RPM-GPG-KEY-HCE-2

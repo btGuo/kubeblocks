@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "verified_at": "2026-12-31T09:44:45.499644+00:00",
+  "base_reference": "v1.1.0-beta.13",
+  "base_commit": "a1cdcfe59c34060775bf269eada250ed469acecc",
+  "component": "kubeblocks",
+  "version": "1.1.0-beta.13",
+  "source_sha256": {
+    ".gitignore": "5b7987cd42c5d625180e179605755849ce91abf21897d65c2577c9cf732e8cd4",
+    "README.md": "6c57ba33611628fa817bf76402fac8ac5d8d50082e512e37287a2a8e79127755",
+    "build.py": "3f90862a5a511ab13baffd1a6114f59b5f3f15da54241816cd609aa9144b9896",
+    "build.sh": "8d8fbb0212d7d7525768ce4a479143bb74f520bd496f7d51c801eb9517e52e4c",
+    "inputs.json": "b967dead97f28632e3f3e727886ef5cfd76b9d70799b4c99333a12ed1d5c0cb9",
+    "recipes/2.0/amd64/Dockerfile": "145c1a548fe6a10b35352f50dc73a26c963ab674ca21141de2ebda8169974d79",
+    "recipes/2.0/arm64/Dockerfile": "2926ceb2cf7799052546966cc680188ea6883be0183267568196c493a76e429c",
+    "recipes/3.0/amd64/Dockerfile": "c922d70e83687640e0933d135edd9e5f9768aaeb1516af279ca035ce995455c7",
+    "recipes/3.0/arm64/Dockerfile": "bf1c69d3638c945737269eb3d60cda5c417da7a588281df75e97ff8085b376d2",
+    "runtime/Dockerfile": "e823722242c8eee2abd2c0cb1b267952ab71fbc646c4c7385a0e58358f2cfc3c",
+    "runtime/hce-2.0.repo": "7100ef7e3dbe19ae48545a2c411c67223660b5f9a5f77002f373d0c8af2d00d0",
+    "runtime/hce-3.0.repo": "2830d2b395a4779a7947dbbc12a7e8e9c1c7a5b6241ac7688dff22993d86c048",
+    "tests/test_build.py": "d1c4dcc0d386a0acf51905a654ea89ee6f6124ab6837f874c909f41b70a67f13"
+  },
+  "local_checks": {
+    "tests": {
+      "exit_code": 0,
+      "log_sha256": "cd9548b6d74080166de04727dc4c68be4dff1c1d06aab286f269b0f88afeec94"
+    },
+    "shell-syntax": {
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "help": {
+      "exit_code": 0,
+      "log_sha256": "effe4b82c921a4c03162305e488124ad8a55a6a730597cd116d4556e7ea66faa"
+    },
+    "checksums": {
+      "exit_code": 0,
+      "log_sha256": "fc7d564ee411c2f6467e93ceaeb80f4a30961522d4289b392c60f8acf53d4e0a"
+    },
+    "check-2.0-amd64": {
+      "exit_code": 0,
+      "log_sha256": "7ecbf97134ad7c59f99bdddc50db2799a1205b0d235753ca03b48044433be284"
+    },
+    "dry-run-2.0-amd64": {
+      "exit_code": 0,
+      "log_sha256": "a4987ef3adf06f01db6d3396fefad57d94f7dfc7255d904d8954e1cf8b3bd254"
+    },
+    "check-2.0-arm64": {
+      "exit_code": 0,
+      "log_sha256": "8ce4f52a016745ddfcd5927f3a999061acd212521992f758c0eee35c7fbaf390"
+    },
+    "dry-run-2.0-arm64": {
+      "exit_code": 0,
+      "log_sha256": "38515dd1d737d3a70a8c8f6c39cbe1b86782fb62011910aa57141a96039503a0"
+    },
+    "check-3.0-amd64": {
+      "exit_code": 0,
+      "log_sha256": "f7782928088778817d727b55f1d560158149a7cb9f47abc05c3360be30e76518"
+    },
+    "dry-run-3.0-amd64": {
+      "exit_code": 0,
+      "log_sha256": "73e02e8a9ee2cf1fc9782b3fd8930a2fd11afbf25948071346282d40d5625c4a"
+    },
+    "check-3.0-arm64": {
+      "exit_code": 0,
+      "log_sha256": "fac6c47e15d29f639da50125628fb0e3571a53c2d57648a8c3aaf098b8b85448"
+    },
+    "dry-run-3.0-arm64": {
+      "exit_code": 0,
+      "log_sha256": "bb6a8e301ae10cea770f9255f6f1c9525dbf5adde802faafc76f13bf988cf711"
+    }
+  },
+  "contract_test_count": 22,
+  "native_builds": {
+    "amd64": {
+      "2.0": {
+        "status": "passed",
+        "image_id": "sha256:e025cb74320fc4800cc5d65a87a8fb8195fdd3469c6c5cd409d422d2c8d1ad4f",
+        "manager_sha256": "0b285ebb6cb66e515e4c23fb75a18a7c66e83ec12e20d489772f942049eaeb92",
+        "entrypoint": [
+          "/manager"
+        ],
+        "user": "65532:65532",
+        "working_dir": "/",
+        "verification": {
+          "shell": "passed",
+          "dynamic_libraries": "passed",
+          "manager_help": {
+            "status": "passed",
+            "exit_code": 2,
+            "stderr_diagnostic": "pflag: help requested",
+            "output_sha256": "b9098908a9153cd99f6b8199e3455c8c20d4f96a5fa46a5d27773279d84979eb"
+          },
+          "kubernetes_integration": "not run",
+          "source_binary_relationship": "unverified"
+        },
+        "executed_snapshot_sha256": "074f9896b6c543b311203e41ef7f5deea73c578fbf783c758a2db7358930ae9e",
+        "result_sha256": "b0aba45399f4247fd0bfb803e0571ba1965edc5257ea3f951c95a6a93236dfbb",
+        "log_sha256": {
+          "candidate-help.log": "56fcfeb690c4873dc5e6a9fdf95c1cf9195ed6297ae011e8ad3479a27449fa31",
+          "image.log": "8c236f487323b1acaef8ad207477e7b1073b9a5b977cde46c18a39c142604a0c",
+          "ldd.log": "a34ab9523e85bf2b370e1afb84a5998de7007958c18b9a79ff32062b0035c29b",
+          "original-help.log": "6902f2ae592233e68db9138b35fd8ccc71dac077d2d58b242c2831ac537cb6dd",
+          "runtime.log": "043fddd8da9093e509f22a734cb15ecd8c5b41cfe8f7b39b6aab6b0b64fc3d82",
+          "shell.log": "e008dd6486d19a8e30614bb250bbb6916034cbd4abe29524907f314e7a7322e2"
+        }
+      },
+      "3.0": {
+        "status": "passed",
+        "image_id": "sha256:1decd6f68287559f7c8d4b3a0a6eb7d25e5d6fe8e0d27622ab37ae65716ca666",
+        "manager_sha256": "0b285ebb6cb66e515e4c23fb75a18a7c66e83ec12e20d489772f942049eaeb92",
+        "entrypoint": [
+          "/manager"
+        ],
+        "user": "65532:65532",
+        "working_dir": "/",
+        "verification": {
+          "shell": "passed",
+          "dynamic_libraries": "passed",
+          "manager_help": {
+            "status": "passed",
+            "exit_code": 2,
+            "stderr_diagnostic": "pflag: help requested",
+            "output_sha256": "b9098908a9153cd99f6b8199e3455c8c20d4f96a5fa46a5d27773279d84979eb"
+          },
+          "kubernetes_integration": "not run",
+          "source_binary_relationship": "unverified"
+        },
+        "executed_snapshot_sha256": "074f9896b6c543b311203e41ef7f5deea73c578fbf783c758a2db7358930ae9e",
+        "result_sha256": "1deb557832dd59c8dbb4d1b3c00fb73d2cb14fde7e7e4615c50dead46996515e",
+        "log_sha256": {
+          "candidate-help.log": "6902f2ae592233e68db9138b35fd8ccc71dac077d2d58b242c2831ac537cb6dd",
+          "image.log": "59e2b6e4305620c9ca555b98363027d9cfce44e58abd7b084d7112d04590bcb0",
+          "ldd.log": "a34ab9523e85bf2b370e1afb84a5998de7007958c18b9a79ff32062b0035c29b",
+          "original-help.log": "6902f2ae592233e68db9138b35fd8ccc71dac077d2d58b242c2831ac537cb6dd",
+          "runtime.log": "e6d7800eaa28f52403ab226757bcad6779ea446f00066599ab1ad4fa2ec4c06a",
+          "shell.log": "fb4d2f8da46778745665ad9c7bd6155f8f481af59246a5cbac7aa1d9d918f1dc"
+        }
+      }
+    },
+    "arm64": {
+      "status": "not run",
+      "completed": "Both HCE base archive checks, dry-run plans and architecture recipes verified."
+    }
+  },
+  "original_image_source": "Existing cached image checked against frozen config and every layer; public manifest lookup was rate-limited by Docker Hub.",
+  "source_binary_relationship": "unverified",
+  "kubernetes_integration": "not run",
+  "rpm_snapshot": "Public repositories are mutable; new image digests can differ.",
+  "evidence_note": "Native builds used the source_sha256 files. verification.json was finalized afterwards; executed_snapshot_sha256 retains the original build snapshot."
+}

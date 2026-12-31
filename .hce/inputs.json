@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "component": "kubeblocks",
+  "version": "1.1.0-beta.13",
+  "upstream": {
+    "repository": "https://github.com/apecloud/kubeblocks",
+    "reference": "v1.1.0-beta.13",
+    "commit": "a1cdcfe59c34060775bf269eada250ed469acecc",
+    "source_binary_relationship": "unverified",
+    "packaging_method": "Copy /manager from the verified original image; no application compilation."
+  },
+  "original_images": {
+    "amd64": {
+      "reference": "docker.io/apecloud/kubeblocks:1.1.0-beta.13",
+      "config_digest": "sha256:3425baa930eb45197b43fe06eb6c8408173b09e080ae530805cd975d22bdfe28",
+      "diff_ids": [
+        "sha256:9486261b5a13f63ca6904b36721527ac8f19df53d300560138d69ae9b4c203de",
+        "sha256:621c35e751a51a9a9dc3e80aa0b7fe8be2a93402ea6ccd307d30852cd7776cda",
+        "sha256:763a77745f27b86cf26b97887b6842d83720e63b1c48848c0ba9ee54e351d63a",
+        "sha256:f0d0eff4c2312a7bd6e21797bdfea5eb35f60e76b555ce2b22794424af2cad36",
+        "sha256:275a30dd8ce958b21daa9ad962c6fbc09f98306ee2f486b65c9075dc257b1412",
+        "sha256:4d049f83d9cf21d1f5cc0e11deaf36df02790d0e60c1a3829538fb4b61685368",
+        "sha256:af5aa97ebe6ce1604747ec1e21af7136ded391bcabe4acef882e718a87c86bcc",
+        "sha256:6f1cdceb6a3146f0ccb986521156bef8a422cdbb0863396f7f751f575ba308f4",
+        "sha256:bd3cdfae1d3fdd83a2231d608969b38b82349777c2fff9a7c12d54f8ac5c9b38",
+        "sha256:4cde6b0bb6f50a5f255eef7b2a42162c661cf776b803225dcac9a659e396bb6b",
+        "sha256:ad51d0769d16ba578106a177987dfe3d2e02c1668c852b795b2f6b024068242a",
+        "sha256:187cfc6d1e3e8a40a5e64653bcd3239c140807dcf1c09e48021178705a5a6139",
+        "sha256:f2392a9484bf6b18f06beaf705b994e31dbb2716c99cf7d03c9c495cd107f364",
+        "sha256:ab7575084ef7be083fb3e70f561b9a894b8b9c53c1f8e0325ebdf317db18d735"
+      ]
+    },
+    "arm64": {
+      "reference": "docker.io/apecloud/kubeblocks:1.1.0-beta.13",
+      "config_digest": "sha256:594cb3ed27f7f6f260afa246e1bbb70997ce8b5332b18a742ce47e20c78d2469",
+      "diff_ids": [
+        "sha256:e842bc95a0a8664498b7881e537b5929e419d590f5a9954fb7f81c73c20fc6c7",
+        "sha256:621c35e751a51a9a9dc3e80aa0b7fe8be2a93402ea6ccd307d30852cd7776cda",
+        "sha256:763a77745f27b86cf26b97887b6842d83720e63b1c48848c0ba9ee54e351d63a",
+        "sha256:f0d0eff4c2312a7bd6e21797bdfea5eb35f60e76b555ce2b22794424af2cad36",
+        "sha256:275a30dd8ce958b21daa9ad962c6fbc09f98306ee2f486b65c9075dc257b1412",
+        "sha256:4d049f83d9cf21d1f5cc0e11deaf36df02790d0e60c1a3829538fb4b61685368",
+        "sha256:af5aa97ebe6ce1604747ec1e21af7136ded391bcabe4acef882e718a87c86bcc",
+        "sha256:6f1cdceb6a3146f0ccb986521156bef8a422cdbb0863396f7f751f575ba308f4",
+        "sha256:bd3cdfae1d3fdd83a2231d608969b38b82349777c2fff9a7c12d54f8ac5c9b38",
+        "sha256:4cde6b0bb6f50a5f255eef7b2a42162c661cf776b803225dcac9a659e396bb6b",
+        "sha256:ad51d0769d16ba578106a177987dfe3d2e02c1668c852b795b2f6b024068242a",
+        "sha256:187cfc6d1e3e8a40a5e64653bcd3239c140807dcf1c09e48021178705a5a6139",
+        "sha256:f2392a9484bf6b18f06beaf705b994e31dbb2716c99cf7d03c9c495cd107f364",
+        "sha256:30f89c0532a37def13e42912190ee168319f487a73916075dd71ea6afca9ba4d"
+      ]
+    }
+  },
+  "bases": {
+    "2.0": {
+      "amd64": {
+        "filename": "hce-2.0-amd64.tar.gz",
+        "archive_sha256": "dca2b355840f0499ac70fcb6af63b2d65ecb3bf008a9173d576cfef5e0c6a8a1",
+        "config_digest": "sha256:0dbc0c595f9875be870d38d7b9893f8a32108df414e8ece3bea7b2e97dcffcae",
+        "diff_ids": [
+          "sha256:c330ee3fe34037ca35124cbaeb3d76ef89f3e531921fb15af12ad5724188780f"
+        ]
+      },
+      "arm64": {
+        "filename": "hce-2.0-arm64.tar.gz",
+        "archive_sha256": "14430d73235fd0fa60118e60d553fccd716e43b85892b9788bea6aa52c389eba",
+        "config_digest": "sha256:f8f06822ee630eeb072921637c836b5b92788efec7d7a160bb2aed79b87318f4",
+        "diff_ids": [
+          "sha256:eb0da8d85ef923edf0d3c3af9cfc15e67c3c6f975ed1349bba14852e95a31e15"
+        ]
+      }
+    },
+    "3.0": {
+      "amd64": {
+        "filename": "hce-3.0-amd64.tar.gz",
+        "archive_sha256": "b160340631e285603f2175767a10204fe44be66b306b305c9b51a70d1b47ec21",
+        "config_digest": "sha256:40a73230955c4b7b442a9befeef4c06b92061f8b3f787e7e08600f071558e94d",
+        "diff_ids": [
+          "sha256:4a1169045fed741b5d6df021f50789b9a99b00b6d82fd5bba20d5f3af6ec11b0"
+        ]
+      },
+      "arm64": {
+        "filename": "hce-3.0-arm64.tar.gz",
+        "archive_sha256": "cc42391559c5576821b3425d99f13b36f4848fb770c536d4634af8a6bc346425",
+        "config_digest": "sha256:d94f1bd4b9cf58c4ebd5f029e4d4e677c23bd80c333e0fb6222ecc7fa6fe3585",
+        "diff_ids": [
+          "sha256:e0569fdc5340c44593d674c6425337b1b372f873fd92c74e01453fa7f8fe4f47"
+        ]
+      }
+    }
+  },
+  "historical_images": {
+    "3.0": {
+      "index_digest": "sha256:6db7ede70652eb932fef4840d8ebb61454b285733be9cf72e2f35bf81afb414e",
+      "platforms": {
+        "amd64": {
+          "manifest_digest": "sha256:f21cec14f4019f33c5842cd01ae2304847188b19c14389be206283975b9e10aa",
+          "config_digest": "sha256:025bf64ea96703ef49f8dddfbdae1650d5eb219b55acb2efaf90432ab60b3a27"
+        },
+        "arm64": {
+          "manifest_digest": "sha256:90d1cd3cecd927e37d243f728ce72629e5d47006cb097315b1aed43fa620825c",
+          "config_digest": "sha256:456fc08a67ae02ff6493fb0090694037cf645f4711b0ea0c02d52e65c2633929"
+        }
+      }
+    },
+    "2.0": {
+      "platforms": {
+        "amd64": {
+          "config_digest": "sha256:392936bf4a7357c51e746f103ed5ca38208e7d695239b45cfee739cd97d76fee",
+          "index_digest": "sha256:3b01c50e1dbda0664452680a8ad9d82c3f91b63dc36513cc53b921660a792f34"
+        },
+        "arm64": {
+          "config_digest": "sha256:e9c245506a4b79433581015b48a9761ff40314c2a9651daf5d0c5af89b0aadda",
+          "index_digest": "sha256:3b01c50e1dbda0664452680a8ad9d82c3f91b63dc36513cc53b921660a792f34"
+        }
+      }
+    }
+  }
+}
